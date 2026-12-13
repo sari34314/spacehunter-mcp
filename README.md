@@ -12,7 +12,7 @@ Built with Python and FastMCP (stdio transport, started with `mcp.run()`).
 
 ## Demo Video
 
-[Watch SpaceHunter Demo](https://github.com/sari34314/spacehunter-mcp/blob/main/Spacehunter-Demo.mp4)
+[Watch SpaceHunter Demo](https://raw.githubusercontent.com/sari34314/spacehunter-mcp/main/Spacehunter-Demo.mp4)
 
 \## Tools
 
