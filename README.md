@@ -10,7 +10,9 @@ Desktop understand what is using disk space. It never deletes, moves, renames or
 
 Built with Python and FastMCP (stdio transport, started with `mcp.run()`).
 
+## Demo Video
 
+[Watch SpaceHunter Demo](https://github.com/sari34314/spacehunter-mcp/blob/main/Spacehunter-Demo.mp4)
 
 \## Tools
 
